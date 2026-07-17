@@ -1,0 +1,14 @@
+{
+  "name": "todolist",
+  "version": "1.0.0",
+  "description": "student REST API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Olachi okafor",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
